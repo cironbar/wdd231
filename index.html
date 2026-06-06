@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Home Page | Charles Irobar</title>
+  <meta name="description" content="WDD 231 responsive course home page featuring dynamic course filtering, certificate courses, credits, and modern web design principles.">
+  <meta name="author" content="Charles Irobar">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/dates.js" defer></script>
+  <script src="scripts/courses.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/logo.svg" alt="Site logo" width="50" height="50">
+      <span>Charles Irobar</span>
+    </div>
+
+    <button id="menu" aria-label="Open navigation menu">☰</button>
+  </header>
+
+  <nav id="nav-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="./chamber/directory.html">Chamber</a>
+    <a href="#">Final</a>
+  </nav>
+
+  <main>
+    <h1>Course Home Page</h1>
+
+    <section class="about-card">
+      <h2>About Me</h2>
+      <p>
+        My name is Charles Irobar. I am learning web development and improving my skills in HTML, CSS, JavaScript, and responsive design.
+      </p>
+    </section>
+
+    <section class="location-card">
+      <h2>Nigeria</h2>
+      <p>
+        Nigeria is a country in West Africa known for its culture, business opportunities, technology growth, and creative people.
+      </p>
+    </section>
+
+    <section class="certificate-card">
+      <h2>Web and Computer Programming Certificate</h2>
+
+      <div class="filters">
+        <button id="all">All Courses</button>
+        <button id="wdd">WDD Courses</button>
+        <button id="cse">CSE Courses</button>
+      </div>
+
+      <p id="credit-total"></p>
+
+      <div id="course-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="socials">
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+
+    <p>
+      &copy; <span id="currentyear"></span> Charles Irobar | Nigeria
+    </p>
+
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lagos Chamber Directory | Charles Irobar</title>
+  <meta name="description" content="Lagos Chamber of Commerce directory page showing local business members in grid and list views.">
+  <meta name="author" content="Charles Irobar">
+
+  <meta property="og:title" content="Lagos Chamber Directory">
+  <meta property="og:description" content="Explore local Lagos Chamber of Commerce business members and services.">
+  <meta property="og:image" content="https://cironbar.github.io/wdd231/chamber/images/og-image.webp">
+  <meta property="og:url" content="https://cironbar.github.io/wdd231/chamber/directory.html">
+
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/dates.js" defer></script>
+  <script src="scripts/directory.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">LC</div>
+      <div>
+        <span>Lagos Chamber</span>
+        <p>Commerce Directory</p>
+      </div>
+    </div>
+
+    <button id="menu" aria-label="Open navigation menu">☰</button>
+  </header>
+
+  
+  <nav id="nav-menu">
+  <a href="index.html">Home</a>
+  <a href="directory.html" class="active">Directory</a>
+  <a href="join.html">Join</a>
+  <a href="discover.html">Discover</a>
+</nav>
+
+  <main>
+    <h1>Business Directory</h1>
+
+    <section class="intro">
+      <h2>Local Business Members</h2>
+      <p>View businesses that are part of the Lagos Chamber of Commerce.</p>
+
+      <div class="view-buttons">
+        <button id="grid">Grid View</button>
+        <button id="list">List View</button>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="visually-hidden">Member Directory List</h2>
+      <div id="members" class="grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <h3>Lagos Chamber of Commerce</h3>
+      <p>25 Marina Road, Lagos, Nigeria</p>
+      <p>info@lagoschamber.org</p>
+      <p>+234 800 123 4567</p>
+    </div>
+
+    <div>
+      <p>WDD 231 Chamber Project</p>
+      <p>Charles Irobar</p>
+      <p>&copy; <span id="currentyear"></span> Lagos Chamber</p>
+      <p id="lastModified"></p>
+    </div>
+  </footer>
+</body>
+</html>

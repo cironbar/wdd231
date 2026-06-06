@@ -1,0 +1,449 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #1f2937;
+}
+
+header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo {
+  background-color: #facc15;
+  color: #0f172a;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.brand span {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.brand p {
+  margin: 0.2rem 0 0;
+  color: #e5e7eb;
+}
+
+#menu {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+nav {
+  display: none;
+  background-color: #1e293b;
+}
+
+nav.open {
+  display: block;
+}
+
+nav a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  padding: 1rem;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #facc15;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  color: #0f172a;
+}
+
+.intro {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+}
+
+.view-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.view-buttons button {
+  border: none;
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.view-buttons button:hover {
+  background-color: #334155;
+}
+
+#members.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.member-card {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+}
+
+.member-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+}
+
+.member-card a {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+#members.list {
+  display: block;
+}
+
+#members.list .member-card {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+#members.list img {
+  display: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  left: -9999px;
+}
+
+footer {
+  margin-top: 2rem;
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}
+
+footer h3 {
+  color: #ffffff;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+
+
+
+.hero {
+  position: relative;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-content {
+  background-color: rgb(15 23 42 / 88%);
+  color: #ffffff;
+  padding: 1rem;
+}
+
+.hero-content h2 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #facc15;
+  color: #0f172a;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.cta-button:hover {
+  background-color: #fde047;
+}
+
+.home-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.events-card,
+.weather-card,
+.spotlight-card {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+  margin-bottom: 1rem;
+}
+
+.events-card article {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+#forecast p {
+  background-color: #f1f5f9;
+  padding: 0.7rem;
+  border-radius: 8px;
+}
+
+#spotlights {
+  display: grid;
+  gap: 1rem;
+}
+
+.spotlight {
+  background-color: #f8fafc;
+  padding: 1rem;
+  border-radius: 10px;
+  border-left: 6px solid #facc15;
+}
+
+.spotlight img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.spotlight a {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+
+.join-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-section,
+.membership-section,
+.thankyou-card {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 700;
+}
+
+input,
+select,
+textarea {
+  padding: 0.75rem;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+input[type="submit"] {
+  background-color: #0f172a;
+  color: #ffffff;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #334155;
+}
+
+.membership-section {
+  display: grid;
+  gap: 1rem;
+}
+
+.membership-card {
+  background-color: #f8fafc;
+  border-left: 6px solid #facc15;
+  padding: 1rem;
+  border-radius: 10px;
+  animation: cardFade 1s ease-in-out;
+}
+
+.membership-card button,
+dialog button {
+  background-color: #0f172a;
+  color: #ffffff;
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+dialog {
+  border: none;
+  border-radius: 10px;
+  padding: 1rem;
+  max-width: 400px;
+}
+
+dialog::backdrop {
+  background-color: rgb(0 0 0 / 60%);
+}
+
+.thankyou-card p {
+  background-color: #f1f5f9;
+  padding: 0.8rem;
+  border-radius: 6px;
+}
+
+@keyframes cardFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+.visitor-card {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+}
+
+#visit-message {
+  font-weight: 700;
+}
+
+.discover-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-areas:
+    "card1"
+    "card2"
+    "card3"
+    "card4"
+    "card5"
+    "card6"
+    "card7"
+    "card8";
+}
+
+.discover-card {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+}
+
+.discover-card figure {
+  margin: 0;
+}
+
+.discover-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.discover-card address {
+  margin: 0.8rem 0;
+  font-style: normal;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.discover-card button {
+  background-color: #0f172a;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.card-1 { grid-area: card1; }
+.card-2 { grid-area: card2; }
+.card-3 { grid-area: card3; }
+.card-4 { grid-area: card4; }
+.card-5 { grid-area: card5; }
+.card-6 { grid-area: card6; }
+.card-7 { grid-area: card7; }
+.card-8 { grid-area: card8; }
+

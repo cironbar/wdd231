@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lagos Chamber Home | Charles Irobar</title>
+  <meta name="description" content="Lagos Chamber of Commerce home page with events, weather, member spotlights, and a call to join.">
+  <meta name="author" content="Charles Irobar">
+
+  <meta property="og:title" content="Lagos Chamber Home">
+  <meta property="og:description" content="Connect with Lagos businesses, events, weather updates, and chamber member spotlights.">
+  <meta property="og:image" content="https://cironbar.github.io/wdd231/chamber/images/og-image.webp">
+  <meta property="og:url" content="https://cironbar.github.io/wdd231/chamber/index.html">
+
+
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/dates.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/flavicon.png" alt="Lagos Chamber logo" width="50" height="50">
+      <div>
+        <span>Lagos Chamber</span>
+        <p>Commerce Directory</p>
+      </div>
+    </div>
+
+    <button id="menu" aria-label="Open navigation menu">☰</button>
+  </header>
+
+  <nav id="nav-menu">
+  <a href="index.html">Home</a>
+  <a href="directory.html">Directory</a>
+  <a href="join.html" class="active">Join</a>
+  <a href="discover.html">Discover</a>
+</nav>
+
+  <main>
+    <h1>Home</h1>
+
+    <section class="hero">
+      <img src="images/hero.png" alt="Lagos business district and chamber community" width="1200" height="500">
+      <div class="hero-content">
+        <h2>Grow Your Business in Lagos</h2>
+        <p>Connect with trusted businesses, events, and opportunities.</p>
+        <a href="#" class="cta-button">Join the Chamber</a>
+      </div>
+    </section>
+
+    <div class="home-grid">
+      <section class="events-card">
+        <h2>Current Events</h2>
+        <article>
+          <h3>Business Networking Breakfast</h3>
+          <p>Join local business owners this Friday for networking, partnership discussions, and growth opportunities.</p>
+        </article>
+
+        <article>
+          <h3>Small Business Training</h3>
+          <p>Learn practical ways to improve customer service, digital marketing, and business operations.</p>
+        </article>
+      </section>
+
+      <section class="weather-card">
+        <h2>Weather</h2>
+        <p id="weather-location">Lagos, Nigeria</p>
+        <p><strong>Temperature:</strong> <span id="current-temp">Loading...</span></p>
+        <p><strong>Condition:</strong> <span id="weather-desc">Loading...</span></p>
+
+        <h3>3-Day Forecast</h3>
+        <div id="forecast"></div>
+      </section>
+    </div>
+
+    <section class="spotlight-card">
+      <h2>Company Spotlights</h2>
+      <div id="spotlights"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <h3>Lagos Chamber of Commerce</h3>
+      <p>25 Marina Road, Lagos, Nigeria</p>
+      <p>info@lagoschamber.org</p>
+      <p>+234 800 123 4567</p>
+    </div>
+
+    <div>
+      <p>WDD 231 Chamber Project</p>
+      <p>Charles Irobar</p>
+      <p>&copy; <span id="currentyear"></span> Lagos Chamber</p>
+      <p id="lastModified"></p>
+    </div>
+  </footer>
+</body>
+</html>
+

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Discover Lagos | Lagos Chamber</title>
+  <meta name="description" content="Discover Lagos attractions, business districts, landmarks, and places of interest.">
+  <meta name="author" content="Charles Irobar">
+
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/dates.js" defer></script>
+  <script src="scripts/discover.js" type="module"></script>
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/flavicon.png" alt="Lagos Chamber logo" width="50" height="50">
+      <div>
+        <span>Lagos Chamber</span>
+        <p>Commerce Directory</p>
+      </div>
+    </div>
+
+    <button id="menu" aria-label="Open navigation menu">☰</button>
+  </header>
+
+  <nav id="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="directory.html">Directory</a>
+    <a href="join.html">Join</a>
+    <a href="discover.html" class="active">Discover</a>
+  </nav>
+
+  <main>
+    <h1>Discover Lagos</h1>
+
+    <section class="visitor-card">
+      <h2>Visitor Information</h2>
+      <p id="visit-message"></p>
+    </section>
+
+    <section>
+      <h2>Places of Interest</h2>
+      <div id="discover-container" class="discover-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <h3>Lagos Chamber of Commerce</h3>
+      <p>25 Marina Road, Lagos, Nigeria</p>
+      <p>info@lagoschamber.org</p>
+      <p>+234 800 123 4567</p>
+    </div>
+
+    <div>
+      <p>WDD 231 Chamber Project</p>
+      <p>Charles Irobar</p>
+      <p>&copy; <span id="currentyear"></span> Lagos Chamber</p>
+      <p id="lastModified"></p>
+    </div>
+  </footer>
+</body>
+</html>

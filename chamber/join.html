@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lagos Chamber Home | Charles Irobar</title>
+  <meta name="description" content="Lagos Chamber of Commerce home page with events, weather, member spotlights, and a call to join.">
+  <meta name="author" content="Charles Irobar">
+
+  <meta property="og:title" content="Lagos Chamber Home">
+  <meta property="og:description" content="Connect with Lagos businesses, events, weather updates, and chamber member spotlights.">
+  <meta property="og:image" content="https://yourgithubusername.github.io/wdd231/chamber/images/og-image.png">
+  <meta property="og:url" content="https://yourgithubusername.github.io/wdd231/chamber/index.html">
+
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <script src="scripts/join.js" defer></script>
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/dates.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/flavicon.png" alt="Lagos Chamber logo" width="50" height="50">
+      <div>
+        <span>Lagos Chamber</span>
+        <p>Commerce Directory</p>
+      </div>
+    </div>
+
+    <button id="menu" aria-label="Open navigation menu">☰</button>
+  </header>
+
+  <nav id="nav-menu">
+  <a href="index.html">Home</a>
+  <a href="directory.html">Directory</a>
+  <a href="join.html" class="active">Join</a>
+  <a href="discover.html">Discover</a>
+</nav>
+
+  <main>
+  <h1>Join the Chamber</h1>
+
+  <div class="join-layout">
+
+    <section class="form-section">
+      <h2>Membership Application</h2>
+
+      <form method="get" action="thankyou.html">
+
+        <label>
+          First Name
+          <input
+            type="text"
+            name="firstName"
+            title="Enter your first name"
+            autocomplete="given-name"
+            required>
+        </label>
+
+        <label>
+          Last Name
+          <input
+            type="text"
+            name="lastName"
+            title="Enter your last name"
+            autocomplete="family-name"
+            required>
+        </label>
+
+        <label>
+          Organization Title
+          <input
+            type="text"
+            name="orgTitle"
+            title="Organization Title"
+            autocomplete="organization-title"
+            pattern="[A-Za-z\\-\\s]{7,}"
+            placeholder="Marketing Manager"
+          >
+        </label>
+
+        <label>
+          Email Address
+          <input
+            type="email"
+            name="email"
+            title="Enter your email"
+            autocomplete="email"
+            placeholder="example@email.com"
+            required>
+        </label>
+
+        <label>
+          Mobile Phone
+          <input
+            type="tel"
+            name="phone"
+            title="Enter phone number"
+            autocomplete="tel"
+            required>
+        </label>
+
+        <label>
+          Organization Name
+          <input
+            type="text"
+            name="business"
+            title="Business Name"
+            autocomplete="organization"
+            required>
+        </label>
+
+        <label>
+          Membership Level
+          <select
+            name="membership"
+            title="Choose Membership"
+            required>
+
+            <option value="">Select Membership</option>
+            <option value="np">NP Membership</option>
+            <option value="bronze">Bronze Membership</option>
+            <option value="silver">Silver Membership</option>
+            <option value="gold">Gold Membership</option>
+
+          </select>
+        </label>
+
+        <label>
+          Business Description
+          <textarea
+            name="description"
+            title="Business Description">
+          </textarea>
+        </label>
+
+        <input
+          type="hidden"
+          id="timestamp"
+          name="timestamp">
+
+        <input
+          type="submit"
+          value="Join Chamber">
+
+      </form>
+    </section>
+
+    <section class="membership-section">
+      <div class="membership-card np-card">
+        <h3>NP Membership</h3>
+        <p>Free for nonprofits</p>
+        <button onclick="document.getElementById('np-modal').showModal()">
+          View Benefits
+        </button>
+      </div>
+
+      <div class="membership-card bronze-card">
+        <h3>Bronze Membership</h3>
+        <p>Affordable business support</p>
+        <button onclick="document.getElementById('bronze-modal').showModal()">
+          View Benefits
+        </button>
+      </div>
+
+      <div class="membership-card silver-card">
+        <h3>Silver Membership</h3>
+        <p>More visibility & training</p>
+        <button onclick="document.getElementById('silver-modal').showModal()">
+          View Benefits
+        </button>
+      </div>
+
+      <div class="membership-card gold-card">
+        <h3>Gold Membership</h3>
+        <p>Premium advertising benefits</p>
+        <button onclick="document.getElementById('gold-modal').showModal()">
+          View Benefits
+        </button>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Modals -->
+
+  <dialog id="np-modal">
+    <h2>NP Membership</h2>
+    <p>Free for nonprofit organizations.</p>
+    <button onclick="document.getElementById('np-modal').close()">
+      Close
+    </button>
+  </dialog>
+
+  <dialog id="bronze-modal">
+    <h2>Bronze Membership</h2>
+    <p>Networking events and training.</p>
+    <button onclick="document.getElementById('bronze-modal').close()">
+      Close
+    </button>
+  </dialog>
+
+  <dialog id="silver-modal">
+    <h2>Silver Membership</h2>
+    <p>Spotlight ads and discounts.</p>
+    <button onclick="document.getElementById('silver-modal').close()">
+      Close
+    </button>
+  </dialog>
+
+  <dialog id="gold-modal">
+    <h2>Gold Membership</h2>
+    <p>Premium advertising and featured listings.</p>
+    <button onclick="document.getElementById('gold-modal').close()">
+      Close
+    </button>
+  </dialog>
+
+</main>
+
+  <footer>
+    <div>
+      <h3>Lagos Chamber of Commerce</h3>
+      <p>25 Marina Road, Lagos, Nigeria</p>
+      <p>info@lagoschamber.org</p>
+      <p>+234 800 123 4567</p>
+    </div>
+
+    <div>
+      <p>WDD 231 Chamber Project</p>
+      <p>Charles Irobar</p>
+      <p>&copy; <span id="currentyear"></span> Lagos Chamber</p>
+      <p id="lastModified"></p>
+    </div>
+  </footer>
+</body>
+</html>
+
